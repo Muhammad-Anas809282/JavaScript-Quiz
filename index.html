@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Quiz – Chapter: Alerts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="card" id="screen-start">
+            <header class="card-head">
+                <div class="brand">JavaScript Quiz</div>
+                <div class="pill">Chapter: 1 - 25</div>
+            </header>
+            <div class="content grid">
+                <div>
+                    <h2 class="title">JavaScript quiz from "A Smarter Way To Learn JavaScript"</h2>
+                    <p class="muted">Covers all the questions from Chapter 1 to Chapter 25</p>
+                </div>
+                <div class="row">
+                    <button class="btn" id="btn-start">Start Quiz</button>
+                    <button class="btn ghost" id="btn-review-questions">Preview Questions</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="screen-quiz" style="display:none">
+            <header class="card-head">
+                <div class="brand">Question <span id="qNum">1</span>/<span id="qTotal">10</span></div>
+                <div class="pill" id="pill-timer">Only for JavaScript practice.</div>
+            </header>
+            <div class="content">
+                <div class="q" id="qText">Question text…</div>
+                <div class="opts" id="opts"></div>
+                <div class="explain" id="explain"></div>
+
+                <div class="progress" aria-label="Progress">
+                    <div class="bar" id="bar"></div>
+                </div>
+
+                <div class="row" style="margin-top:12px">
+                    <button class="btn secondary" id="btn-prev">Previous</button>
+                    <div class="row right" style="flex:1">
+                        <button class="btn secondary" id="btn-check">Check</button>
+                        <button class="btn" id="btn-next">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="screen-review" style="display:none">
+            <header class="card-head">
+                <div class="brand">Your Results</div>
+                <div class="pill" id="pill-time">Time</div>
+            </header>
+            <div class="content">
+                <div class="kpi">
+                    <div class="box">
+                        <div class="small muted">Score</div>
+                        <div id="kpi-score" style="font-size:1.6rem;font-weight:800">0 / 0</div>
+                    </div>
+                    <div class="box">
+                        <div class="small muted">Correct</div>
+                        <div class="badge ok" id="kpi-correct">0</div>
+                    </div>
+                    <div class="box">
+                        <div class="small muted">Incorrect</div>
+                        <div class="badge no" id="kpi-wrong">0</div>
+                    </div>
+                </div>
+                <div id="review-list"></div>
+                <div class="row right" style="margin-top:14px">
+                    <button class="btn secondary" id="btn-restart">Restart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
